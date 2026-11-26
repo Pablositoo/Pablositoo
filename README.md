@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Salut%2C+moi+c'est+Pablo+%F0%9F%91%8B;Data+Scientist+%26+IA+%40+aivancity;Agents+LLM+%C2%B7+IA+locale+%C2%B7+Jeux+3D;Business+%C3%97+Tech+%C3%97+Art" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Salut%2C+moi+c%27est+Pablo+%F0%9F%91%8B;Data+Scientist+%26+IA+%40+aivancity;Agents+LLM+%C2%B7+IA+locale+%C2%B7+Jeux+3D;Business+%C3%97+Tech+%C3%97+Art" alt="Typing SVG"/></a>
 
 <a href="https://x.com/"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white"/></a>
 <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -47,11 +47,18 @@ Traducteur de Langue des Signes Française par vision.<br/>
 </td>
 <td valign="top">
 
-**[📊 valexia-extraction](https://github.com/Pablositoo/valexia-extraction)**<br/>
-Moteur d'analyse d'acquisition : extraction automatique des liasses fiscales.<br/>
-`Python` `Data` `Finance`
+**🔫 Portals**<br/>
+Reverse engineering de Black Ops 1, porté et jouable sur le web.<br/>
+`Reverse Engineering` `Web` `FPS`
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🚀 AVIDITY**<br/>
+Jeu d'avion dans l'espace — simulation spatiale.<br/>
+`Simulation spatiale` `3D` `Gameplay`
+</td></tr>
 </table>
 
 ### 🛠️ Stack
