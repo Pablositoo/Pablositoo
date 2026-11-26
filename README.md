@@ -1,64 +1,67 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Salut%2C+moi+c%27est+Pablo+%F0%9F%91%8B;Data+Scientist+%26+IA+%40+aivancity;Agents+LLM+%C2%B7+IA+locale+%C2%B7+Jeux+3D;Business+%C3%97+Tech+%C3%97+Art" alt="Typing SVG"/></a>
+<img src="./assets/header.svg" width="100%" alt="Pablo — Data Scientist · IA · Creative Tech"/>
 
-<a href="https://x.com/"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://instagram.com/lifeoff.pablo"><img src="https://img.shields.io/badge/Life_Off_Pablo-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=Pablositoo&color=a78bfa&style=for-the-badge&label=VISITES"/>
+<br/>
+
+<a href="https://x.com/"><img src="https://img.shields.io/badge/X-0b0b14?style=for-the-badge&logo=x&logoColor=e9d5ff"/></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-0b0b14?style=for-the-badge&logo=linkedin&logoColor=22d3ee"/></a>
+<a href="https://instagram.com/lifeoff.pablo"><img src="https://img.shields.io/badge/Life_Off_Pablo-0b0b14?style=for-the-badge&logo=instagram&logoColor=f472b6"/></a>
+<img src="https://komarev.com/ghpvc/?username=Pablositoo&color=7c3aed&style=for-the-badge&label=VISITES"/>
+
+<br/><br/>
+
+<img src="./assets/terminal.svg" width="85%" alt="pablo.status()"/>
 
 </div>
 
----
+<br/>
 
-### 🧠 À propos
-```python
-class Pablo:
-    role     = "Data Scientist & IA — L3 PGE @ aivancity Paris"
-    bg       = "BUT TC → double compétence business + tech"
-    builds   = ["agents LLM", "IA locale", "pipelines data", "jeux 3D", "vidéos IA"]
-    motto    = "L'IA classe, le code décide."
-    open_to  = "Stage de fin de L3 · projets freelance"
-```
-
-### 🚀 Projets phares
+## ◆ Projets
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[🛡️ dernier-abri](https://github.com/Pablositoo/dernier-abri)**<br/>
-Jeu 3D de défense propulsé par JEV (TypeSafe AI) : fusion bayésienne, test de Wald, calibration — *0 humain abattu*.<br/>
-`Python` `IA de confiance` `3D`
+### 🛡️ [dernier-abri](https://github.com/Pablositoo/dernier-abri)
+Jeu 3D de défense propulsé par **JEV (TypeSafe AI)** — l'IA classe, le code décide. Fusion bayésienne, test de Wald, calibration. *0 humain abattu.*
+
+`Python` `Three.js` `Bayesian` `IA de confiance`
+
 </td>
 <td width="50%" valign="top">
 
-**🔥 element**<br/>
-MMORPG / FPS élémentaire sous Unity — 400+ commits ce mois-ci.<br/>
-`C#` `Unity` `Gameplay`
+### 🔥 ELEMENT
+Action-RPG 3D sous Unity 6 : 4 éléments, classes, donjons, arènes 1v1 → 4v4. Sortie Mac puis App Store.
+
+`C#` `Unity 6` `URP` `🔒 privé`
+
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**🔫 Portals**<br/>
-Reverse engineering de Black Ops 1, porté et jouable sur le web.<br/>
-`Reverse Engineering` `Web` `FPS`
+### 🔫 Portals
+Reverse engineering de *Black Ops 1*, porté et jouable dans le navigateur.
+
+`Reverse Engineering` `Web` `🔒 privé`
+
 </td>
 <td valign="top">
 
-**🚀 AVIDITY**<br/>
-Jeu d'avion dans l'espace — simulation spatiale.<br/>
-`Simulation spatiale` `3D` `Gameplay`
-</td></tr>
+### 🚀 AVIDITY
+Jeu d'avion dans l'espace — simulation spatiale.
+
+`Simulation` `3D` `🔒 privé`
+
+</td>
+</tr>
 </table>
 
-### 🛠️ Stack
+## ◆ Stack
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,react,threejs,nodejs,ts,cs,unity,supabase,docker,git&perline=12"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,react,threejs,ts,nodejs,cs,unity,supabase,docker,git&perline=12&theme=dark"/>
 </p>
 
-### 📈 Activité
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pablositoo&bg_color=0a0a12&color=e9d5ff&line=a78bfa&point=22d3ee&area=true&hide_border=true" width="100%"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b14,50:7c3aed,100:22d3ee&height=120&section=footer&animation=twinkling" width="100%"/>
