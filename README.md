@@ -33,7 +33,7 @@ Jeu 3D de défense propulsé par JEV (TypeSafe AI) : fusion bayésienne, test de
 </td>
 <td width="50%" valign="top">
 
-**[🔥 element](https://github.com/Pablositoo/element)**<br/>
+**🔥 element**<br/>
 MMORPG / FPS élémentaire sous Unity — 400+ commits ce mois-ci.<br/>
 `C#` `Unity` `Gameplay`
 </td>
@@ -41,19 +41,11 @@ MMORPG / FPS élémentaire sous Unity — 400+ commits ce mois-ci.<br/>
 <tr>
 <td valign="top">
 
-**[🤟 traducteur-lsf](https://github.com/Pablositoo/traducteur-lsf)**<br/>
-Traducteur de Langue des Signes Française par vision.<br/>
-`Python` `Computer Vision` `Accessibilité`
-</td>
-<td valign="top">
-
 **🔫 Portals**<br/>
 Reverse engineering de Black Ops 1, porté et jouable sur le web.<br/>
 `Reverse Engineering` `Web` `FPS`
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td valign="top">
 
 **🚀 AVIDITY**<br/>
 Jeu d'avion dans l'espace — simulation spatiale.<br/>
